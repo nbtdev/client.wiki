@@ -38,6 +38,9 @@ Each instance of a combat or transport unit in a league is made from a Unit Temp
 
 Specific templates of a Light Battlemech might be "Jenner", "KitFox", and so on. Templates are defined entirely by the league admin; there are no combat unit types, classes or templates inherent to any league. 
 
+## Unit Instances
+These are what teams actually use, move around, purchase, etc. Each instance is tracked individually, so it is possible to specify particular units to use in a given battle. It is also possible to track a unit through its lifetime (sales, theft, damage/repair, and so on). 
+
 ## Template Properties
 
 Separate from this classification, properties can be defined and associated with each unit type. For instance, a property "Tonnage" might be defined and associated with the "BattleMech" type, and "Jenner" may have a value of 35 for this property, and "KitFox" may have a value of 30 for this property. Properties can be required or optional, and the semantic meaning of each is understood by, and used in, logic modules specific to that league. There is no limit to the number of properties that can be defined for unit types, but they should each be known and understood by the league code. 

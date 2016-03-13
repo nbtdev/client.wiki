@@ -41,6 +41,8 @@ Specific templates of a Light Battlemech might be "Jenner", "KitFox", and so on.
 ## Unit Instances
 These are what teams actually use, move around, purchase, etc. Each instance is tracked individually, so it is possible to specify particular units to use in a given battle. It is also possible to track a unit through its lifetime (sales, theft, damage/repair, and so on). 
 
+Each unit instance is an instance of a particular template, and at any given time has a single owner (or no owner, for units that are up for sale at factories or in open markets). Additionally, a unit instance has its own values for experience and movement/speed/agility, which is useful in games that use those values.
+
 ## Template Properties
 
 Separate from this classification, properties can be defined and associated with each unit type. For instance, a property "Tonnage" might be defined and associated with the "BattleMech" type, and "Jenner" may have a value of 35 for this property, and "KitFox" may have a value of 30 for this property. Properties can be required or optional, and the semantic meaning of each is understood by, and used in, logic modules specific to that league. There is no limit to the number of properties that can be defined for unit types, but they should each be known and understood by the league code. 
